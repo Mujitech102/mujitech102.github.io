@@ -57,10 +57,10 @@
     'repair-switzerland.html':'repair','reparation-suisse.html':'repair','riparazione-svizzera.html':'repair',
     'onlineshop-erstellen.html':'webdesign','online-store-development.html':'webdesign','creation-boutique-en-ligne.html':'webdesign','creazione-ecommerce.html':'webdesign'
   };
-  const serviceArea=pcAreas[pageName]||otherAreas[pageName]||({'anfrage.html':'repair','reparaturanfrage.html':'repair','reparaturen.html':'repair','preise.html':'repair','reparatur-schweiz.html':'repair','geraet-verkaufen.html':'device_purchase','privatkunden.html':'private_support','unternehmen.html':'business_it','websites.html':'webdesign','shop.html':'shop','iphones.html':'shop','refurbished.html':'shop','iphone-14-pro-max.html':'shop','iphone-17-pro-max.html':'shop','kontakt.html':'contact'})[pageName]||(pageName.startsWith('gaming-pc')||pageName==='computer.html'?'gaming_pc':repairPath?'repair':'general');
+  const serviceArea=pcAreas[pageName]||otherAreas[pageName]||({'anfrage.html':'repair','reparaturanfrage.html':'repair','reparaturen.html':'repair','preise.html':'repair','reparatur-schweiz.html':'repair','privatkunden.html':'private_support','unternehmen.html':'business_it','websites.html':'webdesign','shop.html':'shop','iphones.html':'shop','refurbished.html':'shop','iphone-14-pro-max.html':'shop','iphone-17-pro-max.html':'shop','kontakt.html':'contact'})[pageName]||(pageName.startsWith('gaming-pc')||pageName==='computer.html'?'gaming_pc':repairPath?'repair':'general');
   const areas=new Set(['repair','gaming_pc','webdesign','device_purchase','private_support','business_it','shop','contact','general']);
   // Only fixed option values become analytics categories; never send free-form input.
-  const contactAreas={'Reparatur':'repair','Privatkunden-Service':'private_support','Geräteankauf':'device_purchase','Produktanfrage':'shop','IT-Support KMU':'business_it','IT-Betreuung':'business_it','Hardware-Beschaffung':'business_it','Firmenhandys':'business_it','Telekom-Anfrage':'business_it','Website':'webdesign','Microsoft 365 / Google Workspace':'business_it','Sonstiges':'contact'};
+  const contactAreas={'Reparatur':'repair','Privatkunden-Service':'private_support','Produktanfrage':'shop','IT-Support KMU':'business_it','IT-Betreuung':'business_it','Hardware-Beschaffung':'business_it','Firmenhandys':'business_it','Telekom-Anfrage':'business_it','Website':'webdesign','Microsoft 365 / Google Workspace':'business_it','Sonstiges':'contact'};
   const categoryFor=value=>Object.prototype.hasOwnProperty.call(contactAreas,value)?contactAreas[value]:null;
   const pageArea=()=>pageName==='kontakt.html'?(categoryFor(document.querySelector('select[name="bereich"]')?.value)||categoryFor(campaignParams.get('service'))||(location.hash==='#business'?'business_it':'contact')):serviceArea;
   const enquiryArea=form=>categoryFor(form?.querySelector?.('select[name="bereich"]')?.value)||pageArea();
@@ -73,7 +73,7 @@
   window.MujiMeasureEnquiry=(phase,service,language)=>{
     if(!/^\/assistent\/(?:index\.html)?$/.test(location.pathname) ||
        !['de','en','fr','it'].includes(language) || !allowed || testMode)return;
-    const area={repair:'repair',web:'webdesign',shop:'shop',private:'private_support',business:'business_it',product:'shop',sell:'device_purchase'};
+    const area={repair:'repair',web:'webdesign',shop:'shop',private:'private_support',business:'business_it',product:'shop'};
     const params={service_area:Object.hasOwn(area,service)?area[service]:'general',language};
     if(phase==='start'&&!assistantStarted){
       assistantStarted=true;

@@ -1,3 +1,7 @@
+## Device buyback removed — 3 December 2026
+
+Mujitech no longer offers to buy devices from customers. Do not restore device-selling navigation, enquiry options, forms, bot claims, SEO copy or the removed geraet-verkaufen pages in any language. Shop sales to customers and e-commerce website services remain available. Historical generators must be adapted before reuse.
+
 ## Current address — 26 November 2026
 
 The user confirms the move is effective immediately: Oberzilstrasse 2B, 9016 St. Gallen, Switzerland. General marketing uses St. Gallen; Abtwil is only a served area. Handover remains by appointment, no public walk-in shop and no company sign. Preserve existing online contact times; no new opening hours. Current reviewed public files are authoritative: historical generators must not restore Moosstrasse/9030/Abtwil as the business address. Preserve page URLs, canonical/hreflang, prices-on-request and consent/Tally measurement. Legacy handover=abtwil resolves to the current St. Gallen handover; new links use handover=st-gallen.

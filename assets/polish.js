@@ -13,7 +13,7 @@
   for(const menu of document.querySelectorAll('.muji-shop-menu:not(.muji-repair-menu), .gaming-category-nav')){
    for(const link of menu.querySelectorAll('a')){
     const route=new URL(link.href,location.href).pathname;
-    if(!/\/(shop|geraet-verkaufen|refurbished|gaming-pcs|software)\.html$/.test(route))link.remove();
+    if(!/\/(shop|refurbished|gaming-pcs|software)\.html$/.test(route))link.remove();
     if(/\/refurbished\.html$/.test(route))link.textContent=smartphones;
    }
    const destination=menu.matches('.gaming-category-nav')?menu:menu.querySelector('summary + div');
