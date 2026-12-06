@@ -1,3 +1,7 @@
+## Confirmed online availability in MujiBot — 6 December 2026
+
+MujiBot appointment answers now match the already confirmed daily online availability (08:00–20:00 including Sundays), phone subject to availability, and appointment-only handover in all four languages. No walk-in opening hours or new availability promise added. Corrected Italian `ad St. Gallen` to `a St. Gallen` in the bot and enquiry footer. Updated the bot loader and wizard script versions; submission logic, Tally configuration, prices and customer data unchanged.
+
 ## Italian locality wording — 6 December 2026
 
 Corrected the grammatical locality phrase `ad San Gallo` to `a San Gallo` in the existing Italian HTML, including visible text, titles, descriptions and structured data. No services, prices, URLs, canonical/hreflang, enquiry logic or contact details changed. Keep this wording when maintaining Italian copy; do not regenerate current pages using historical generators.
