@@ -1,3 +1,7 @@
+## Italian locality wording — 6 December 2026
+
+Corrected the grammatical locality phrase `ad San Gallo` to `a San Gallo` in the existing Italian HTML, including visible text, titles, descriptions and structured data. No services, prices, URLs, canonical/hreflang, enquiry logic or contact details changed. Keep this wording when maintaining Italian copy; do not regenerate current pages using historical generators.
+
 ## Device buyback removed — 3 December 2026
 
 Mujitech no longer offers to buy devices from customers. Do not restore device-selling navigation, enquiry options, forms, bot claims, SEO copy or the removed geraet-verkaufen pages in any language. Shop sales to customers and e-commerce website services remain available. Historical generators must be adapted before reuse.
