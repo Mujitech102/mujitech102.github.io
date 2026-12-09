@@ -1,3 +1,7 @@
+# Legal clarification — 10 December 2026
+
+Four legal pages add pre-contract scope/approval, a separate defect procedure, inspection/repair/replacement, shipping-damage evidence, causal warranty assessment and preservation of mandatory rights. No retroactive contract changes. Existing privacy/provider/consent descriptions, warranty periods, offers and forms are unchanged. Customer PDF visual redesign is a separate unapproved preview.
+
 ## Confirmed online availability in MujiBot — 6 December 2026
 
 MujiBot appointment answers now match the already confirmed daily online availability (08:00–20:00 including Sundays), phone subject to availability, and appointment-only handover in all four languages. No walk-in opening hours or new availability promise added. Corrected Italian `ad St. Gallen` to `a St. Gallen` in the bot and enquiry footer. Updated the bot loader and wizard script versions; submission logic, Tally configuration, prices and customer data unchanged.
