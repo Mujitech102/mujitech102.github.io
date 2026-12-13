@@ -1,3 +1,11 @@
+# SEO intent and online contact availability — 13 December 2026 (publication approved)
+
+Four home pages identify repair and St. Gallen in the H1; existing other services remain accessible. Four laptop/PC pages consolidate the repeated lead, add symptom shortcuts and model-specific display/battery/port guidance, and use device-neutral repair links: a generic PC/laptop enquiry must ask the device type instead of preselecting a laptop through problem=computer. Four repair overviews route by device/fault; four webdesign pages explain the existing packages without changing scope or amounts. Home iPhone links use the canonical refurbished route directly; legacy aliases remain available.
+
+The existing daily 08:00–20:00 online availability belongs to ContactPoint.hoursAvailable, not general business openingHoursSpecification. Phone remains subject to availability and handover by appointment only. Preserve this distinction on all language variants, contact pages and existing aliases. WebPage title/description follow current page metadata. No prices, URLs, sitemap, robots, offers, warranties, tracking or submission code change.
+
+Before release run validate.py, test_measurement.js, test_pricing_bot.js, test_wizard_summary.cjs, test_web_offer_context.cjs and test_no_buyback.cjs. Browser-check 390px/1440px, the three symptom anchors, all four device-neutral repair enquiries and existing web-package context without sending. Private search metrics/reports remain outside this public repository. Historical generators must not restore the former generic business hours or replace the reviewed copy.
+
 # Legal clarification — 10 December 2026
 
 Four legal pages add pre-contract scope/approval, a separate defect procedure, inspection/repair/replacement, shipping-damage evidence, causal warranty assessment and preservation of mandatory rights. No retroactive contract changes. Existing privacy/provider/consent descriptions, warranty periods, offers and forms are unchanged. Customer PDF visual redesign is a separate unapproved preview.

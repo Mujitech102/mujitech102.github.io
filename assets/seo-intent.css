@@ -1,0 +1,8 @@
+/* Existing repair guides: accessible symptom shortcuts without altering site-wide layout. */
+.seo-fault-nav{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 28px}
+.seo-fault-nav a{display:inline-flex;align-items:center;box-sizing:border-box;min-height:44px;max-width:100%;padding:10px 14px;border:1px solid #ccc;border-radius:10px;background:#fafafa;color:#111;line-height:1.4;text-underline-offset:4px;overflow-wrap:anywhere}
+.seo-fault-nav a:focus-visible{outline:3px solid #1769c2;outline-offset:3px}
+.repair-guide-main #display-akku,.repair-guide-main #computer-entscheidung,.repair-guide-main #reparaturkosten{scroll-margin-top:110px}
+.repair-guide-main #display-akku dt{margin-top:18px}
+.repair-guide-main #display-akku dd{margin:6px 0 18px;line-height:1.65}
+@media(max-width:560px){.seo-fault-nav{display:grid;grid-template-columns:1fr}.seo-fault-nav a{width:100%}}
