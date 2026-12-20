@@ -1,3 +1,9 @@
+# Approved responsive design — 20 December 2026
+
+User selected desktop option 1 and mobile option 2 with the AI screen-repair illustration. Four homepages use the short monochrome layout; supporting service, workshop, review and handover details remain accessible in native disclosures. Shared polish CSS provides the compact header, consistent spacing/buttons and mobile typography across existing content pages. Secondary service directories on service subpages are native disclosures, preserving their links and copy. Hash navigation opens ancestor disclosures.
+
+Catalogue markup, catalogue data, enquiry/Tally code, consent/measurement, bot code, offers and legal text are unchanged. The new AI image is explicitly an illustration, not a workshop photo. Responsive JPEG derivatives are 18/52 KB. Keep the user's approved desktop/mobile difference; do not regenerate old homepages or undo the compact navigation. No real test submissions. Validate and browser-check before publication.
+
 # SEO intent and online contact availability — 13 December 2026 (publication approved)
 
 Four home pages identify repair and St. Gallen in the H1; existing other services remain accessible. Four laptop/PC pages consolidate the repeated lead, add symptom shortcuts and model-specific display/battery/port guidance, and use device-neutral repair links: a generic PC/laptop enquiry must ask the device type instead of preselecting a laptop through problem=computer. Four repair overviews route by device/fault; four webdesign pages explain the existing packages without changing scope or amounts. Home iPhone links use the canonical refurbished route directly; legacy aliases remain available.

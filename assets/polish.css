@@ -139,3 +139,144 @@ body > header.muji-unified-header { z-index: 1000; }
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Approved 20 Dec 2026: calm monochrome design; desktop option 1 / mobile option 2. */
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body .muji-unified-header .muji-nav-shell{max-width:1120px;min-height:78px;position:relative;gap:24px;flex-wrap:wrap;justify-content:space-between}
+body .muji-unified-header .muji-brand{font-size:25px;letter-spacing:-.035em;flex-shrink:0;gap:11px}
+body .muji-unified-header .muji-brand img{width:36px;height:36px;border-radius:7px}
+body .muji-unified-header .muji-menu-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;background:#fff;color:#111;border:1px solid #ddd;border-radius:10px;font-family:inherit;font-size:14px;font-weight:600;line-height:1.4;cursor:pointer}
+body .muji-unified-header .muji-quick-nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-size:14px;font-weight:600}
+body .muji-unified-header .muji-quick-nav a{display:flex;align-items:center;min-height:48px;color:#111;text-decoration:none}
+body .muji-unified-header .muji-site-nav{display:none;flex:0 0 100%;width:100%;max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain;padding:12px 0 22px;font-size:15px}
+body .muji-unified-header .muji-site-nav.muji-nav-open{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px;align-items:start}
+body .muji-unified-header .muji-site-nav>a,body .muji-unified-header .muji-shop-menu>summary{display:flex;align-items:center;min-height:48px;padding:12px 8px;line-height:1.4;white-space:normal;overflow-wrap:break-word}
+body .muji-unified-header .muji-shop-menu>div{position:static;min-width:0;margin:0 0 8px;padding:8px;box-shadow:none;border:1px solid #eee;background:#fafafa;gap:3px}
+body .muji-unified-header .muji-shop-menu>div a{padding:10px;min-height:44px;display:flex;align-items:center;font-weight:500}
+body .muji-unified-header .muji-site-nav a.muji-nav-action{white-space:normal;justify-content:center}
+body .muji-unified-header .muji-brand:hover,body .muji-unified-header .muji-quick-nav a:hover{text-decoration:none}
+body .muji-unified-header .muji-quick-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+body .language-bar{padding-block:8px;background:#fff;border-bottom:1px solid #eee}
+body .language-bar>.wrap{justify-content:flex-end;gap:12px}
+body .language-label{font-size:12px}
+body .language-options{display:flex;flex-wrap:wrap;gap:5px}
+body .language-options a{font-size:12px;min-height:40px;padding:8px 11px;border-radius:8px;box-shadow:none}
+body :is(.repair-card,.business-card,.private-card,.quality-card,.w-card,.w-aside,.contact-card,.service-search article){box-shadow:none!important;border:1px solid #ddd!important;background:#fff!important;border-radius:14px!important}
+body :is(.repair-section,.business-section,.private-section,.quality-section,.w-section){padding-block:32px}
+body main :is(h1,h2,h3){letter-spacing:-.035em;line-height:1.2}
+body main h1{font-size:clamp(32px,4.3vw,56px)}
+body main :is(.btn,.button,.w-btn,.m-button,.gaming-btn,.shop-btn){min-height:48px;border-radius:10px;box-shadow:none!important;text-align:center}
+body .service-search{box-shadow:none;border-radius:14px}
+body .service-search-grid{gap:14px}
+body .service-search-grid article{padding:22px}
+body :is(.repair-guide-main,.business-page,.private-page,.contact-page,.price-main){line-height:1.65}
+body :is(.repair-guide-main,.business-page,.private-page,.contact-page) p{max-width:76ch}
+body .ui-subpage-more{width:min(1120px,calc(100% - 40px));margin:28px auto;box-sizing:border-box}
+body .ui-subpage-more>summary{padding:18px 0;font-weight:650;font-size:17px;cursor:pointer;border-block:1px solid #ddd;min-height:52px}
+body .ui-subpage-more .service-search{width:100%;margin:20px 0}
+.ui-home,.ui-home *{box-sizing:border-box}
+body .ui-home{color:#111;background:#fff;margin:0;padding:0;max-width:none}
+.ui-home-wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+body .ui-home-hero{padding:64px 0 44px;background:#fff}
+.ui-home-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;column-gap:70px;align-items:start}
+body .ui-home-kicker{grid-column:1;grid-row:1;font-size:12px;line-height:1.5;letter-spacing:.13em;text-transform:uppercase;font-weight:650;margin:0 0 22px;color:#555}
+body .ui-home h1{grid-column:1;grid-row:2;font-size:clamp(46px,5.5vw,68px);font-weight:750;line-height:1.07;letter-spacing:-.055em;margin:0 0 22px;max-width:740px;overflow-wrap:normal;hyphens:none}
+body .ui-home-lead{grid-column:1;grid-row:3;max-width:620px;font-size:19px;line-height:1.6;color:#555;margin:0 0 28px}
+body .ui-home-art{grid-column:2;grid-row:1/6;margin:18px 0 0;padding:12px 12px 8px;border:1px solid #eee;border-radius:18px;background:#fafafa;align-self:center;width:100%;min-width:0}
+.ui-home-art img{display:block;width:100%;height:auto;max-height:230px;object-fit:contain;mix-blend-mode:multiply;border-radius:12px}
+body .ui-home-art figcaption{font-size:11px;line-height:1.4;text-align:center;color:#777;margin-top:5px}
+body .ui-home-actions{grid-column:1;grid-row:4;display:flex;gap:12px;flex-wrap:wrap}
+body .ui-home-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;max-width:100%;padding:14px 22px;border:1px solid #111;border-radius:10px;background:#111;color:#fff!important;-webkit-text-fill-color:#fff;text-decoration:none;line-height:1.4;font:650 16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;box-shadow:none}
+body .ui-home-button:hover{background:#333}
+body .ui-home-button.ui-home-secondary{background:#fff;color:#111!important;-webkit-text-fill-color:#111;border-color:#ccc}
+body .ui-home-button.ui-home-secondary:hover{background:#f6f6f6}
+body .ui-home-note{grid-column:1;grid-row:5;font-size:13px;line-height:1.6;color:#666;margin:20px 0 0}
+body .ui-home-services{padding:0 0 36px}
+.ui-home-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+body .ui-home-card{display:block;padding:27px;border:1px solid #ddd;border-radius:16px;color:#111;background:#fff;text-decoration:none;box-shadow:none;min-width:0}
+.ui-home-card:hover{background:#fafafa}
+body .ui-home-card h3{font-size:23px;line-height:1.2;margin:0 0 12px;letter-spacing:-.035em;font-weight:700}
+body .ui-home-card p{font-size:15px;line-height:1.6;color:#555;margin:0 0 18px}
+.ui-home-card>span{font-size:14px;font-weight:650;line-height:1.5}
+.ui-home-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body .ui-home>#ablauf{width:min(1120px,calc(100% - 48px));margin:0 auto;border-top:1px solid #ddd;padding:30px 0}
+body .ui-home>#ablauf>.wrap{width:100%}
+body .ui-home>#ablauf h2{font-size:26px;margin:0 0 22px}
+body .ui-home>#ablauf .quality-grid{gap:24px}
+body .ui-home>#ablauf .quality-card{border:0!important;border-radius:0!important;padding:0;box-shadow:none}
+body .ui-home>#ablauf h3{font-size:18px;margin:0 0 8px}
+body .ui-home>#ablauf .quality-card p{font-size:14px;line-height:1.65;color:#555;margin:0}
+body .ui-home .m-guarantee{font-size:14px;color:#555;margin:22px 0}
+body .ui-home #ablauf .m-actions{gap:12px;flex-wrap:wrap}
+body .ui-home-details{padding:0 0 20px}
+.ui-disclosure{border-top:1px solid #ddd}
+.ui-disclosure>summary{cursor:pointer;min-height:56px;padding:18px 0;font-size:16px;font-weight:650;line-height:1.5;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.ui-disclosure>summary::-webkit-details-marker{display:none}
+.ui-disclosure>summary::after{content:'+';font-size:23px;font-weight:400;line-height:1;flex:none}
+.ui-disclosure[open]>summary::after{content:'−'}
+body .ui-home .ui-disclosure :is(.service-search,.workshop-story,.m-reviews){width:100%;margin:0;padding:22px 0 28px;background:#fff;border:0;box-shadow:none}
+body .ui-home .ui-disclosure :is(.wrap,.workshop-inner){width:100%;max-width:none}
+body .ui-home .ui-disclosure h2{font-size:25px}
+body .ui-home .ui-disclosure .m-review-track{animation:none;transform:none;display:flex;overflow:auto;max-width:100%;gap:14px;padding-bottom:16px}
+body .ui-home .ui-disclosure .m-review-card[aria-hidden=true]{display:none}
+.ui-home-existing-terms{padding:4px 0 20px}
+.ui-home-faults{padding-bottom:24px}
+body .ui-home-faults .m-service-grid{max-width:750px}
+body .ui-home>.service-area{padding-top:8px;padding-bottom:24px;font-size:13px;color:#666}
+.ui-home-dock{display:none}
+body:has(.ui-home) .fixed-contact-actions{display:none!important}
+body:has(.ui-home) #muji-electric-canvas{display:none!important}
+body .ui-home :is(a,summary):focus-visible,body .muji-unified-header .muji-quick-nav a:focus-visible{outline:3px double #111;outline-offset:4px}
+@media(min-width:701px) and (max-width:1000px){.ui-home-hero-grid{grid-template-columns:minmax(0,1fr) 240px;column-gap:30px}body .ui-home h1{font-size:48px}.ui-home-card-grid{gap:12px}body .ui-home-card{padding:22px}.ui-home-art img{max-height:180px}}
+@media(max-width:700px){
+ body .muji-unified-header .muji-nav-shell{width:calc(100% - 36px);min-height:68px;gap:0}
+ body .muji-unified-header .muji-brand{font-size:24px;gap:10px}
+ body .muji-unified-header .muji-brand img{width:32px;height:32px}
+ body .muji-unified-header .muji-menu-toggle{min-height:48px;border:0;padding:10px 0 10px 14px;font-size:15px;font-weight:500}
+ body .muji-unified-header .muji-quick-nav{display:none}
+ body .muji-unified-header .muji-site-nav.muji-nav-open{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;max-height:calc(100dvh - 120px)}
+ body .muji-unified-header .muji-site-nav{font-size:14px}
+ body .language-bar>.wrap{width:calc(100% - 36px);justify-content:flex-end;margin:0 auto}
+ body .language-label{display:none}
+ body .language-options{gap:3px;flex-wrap:nowrap;max-width:100%}
+ body .language-options a{padding:7px 9px;font-size:12px;min-height:40px;line-height:1.4}
+ body main :is(h1){font-size:clamp(29px,8vw,40px);line-height:1.12;overflow-wrap:break-word}
+ body main :is(.repair-section,.business-section,.private-section,.quality-section,.w-section){padding-block:25px}
+ body :is(.repair-card,.business-card,.private-card,.quality-card,.w-card,.w-aside,.contact-card,.service-search article){padding:20px}
+ body .ui-subpage-more{width:calc(100% - 36px);margin-block:22px}
+ body .ui-home-hero{padding:32px 0 26px}
+ .ui-home-wrap{width:calc(100% - 36px)}
+ .ui-home-hero-grid{grid-template-columns:minmax(0,1fr) 110px;column-gap:12px}
+ body .ui-home-kicker{grid-column:1/-1;grid-row:1;font-size:11px;margin:0 0 18px}
+ body .ui-home h1{grid-column:1/-1;grid-row:2;font-size:40px;line-height:1.08;letter-spacing:-.055em;margin:0 0 20px;overflow-wrap:normal;hyphens:none}
+ body .ui-home-lead{grid-column:1;grid-row:3;font-size:16px;line-height:1.55;margin:0;max-width:none}
+ body .ui-home-art{grid-column:2;grid-row:3;padding:4px;margin:0;border-radius:12px;align-self:center}
+ .ui-home-art img{width:100%;height:auto;max-height:95px;border-radius:8px}
+ body .ui-home-art figcaption{font-size:10px;line-height:1.35;margin-top:3px}
+ body .ui-home-actions{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px}
+ body .ui-home-button{width:100%;min-height:52px;font-size:16px;padding:13px 18px}
+ body .ui-home-note{grid-column:1/-1;grid-row:5;font-size:12px;line-height:1.5;margin-top:16px}
+ .ui-home-card-grid{grid-template-columns:1fr;gap:12px}
+ body .ui-home-card{padding:21px}
+ body .ui-home-card h3{font-size:22px;margin-bottom:9px}
+ body .ui-home-card p{font-size:15px;margin-bottom:12px}
+ body .ui-home-services{padding-bottom:28px}
+ body .ui-home>#ablauf{width:calc(100% - 36px);padding:25px 0}
+ body .ui-home>#ablauf h2{font-size:23px}
+ body .ui-home>#ablauf .quality-grid{grid-template-columns:1fr;gap:20px}
+ body .ui-home #ablauf .m-actions{display:grid;grid-template-columns:1fr}
+ body .ui-home #ablauf .m-actions .m-button{width:100%;font-size:15px}
+ .ui-disclosure>summary{font-size:16px;min-height:56px;padding:17px 0}
+ body .ui-home-dock{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:805;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#ffffffed;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #ddd}
+ body .ui-home-dock .ui-home-button{flex:1;width:auto;min-width:0;font-size:14px;min-height:48px;padding:10px 12px;line-height:1.4}
+ body:has(.ui-home){padding-bottom:calc(78px + env(safe-area-inset-bottom))!important}
+ body:has(.ui-home) .mujibot-launcher{bottom:calc(84px + env(safe-area-inset-bottom))!important;left:12px!important;width:44px!important;height:44px!important}
+ body:has(.ui-home) .mujibot-panel{bottom:calc(140px + env(safe-area-inset-bottom))!important;max-height:calc(100dvh - 160px)!important}
+ body:has(.ui-home) .ch-privacy-banner{bottom:calc(78px + env(safe-area-inset-bottom));z-index:1000}
+}
+@media(max-width:360px){body .ui-home h1{font-size:37px}.ui-home-hero-grid{grid-template-columns:minmax(0,1fr) 100px}.ui-home-art figcaption{font-size:9px}}
+@media(prefers-reduced-motion:reduce){body .ui-home *,body .muji-unified-header .muji-site-nav{animation:none!important;scroll-behavior:auto!important}}
+@media print{.ui-home-dock,.muji-quick-nav{display:none!important}body .ui-home-art{max-width:220px}}
+/* Keep the menu label intact on catalogue templates with their own controls. */
+body .muji-unified-header .muji-menu-toggle{flex:0 0 auto!important;width:auto!important;min-width:80px;max-width:none;white-space:nowrap;overflow:visible;box-sizing:border-box;text-indent:0}
+#muji-electric-canvas{display:none!important}
