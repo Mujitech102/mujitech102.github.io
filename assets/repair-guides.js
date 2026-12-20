@@ -13,7 +13,7 @@
   const make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;};
   models.forEach(name=>{const option=make('option','',name);option.value=name;select.append(option);});
   const render=()=>{result.replaceChildren();const selected=rows.filter(r=>r[0]===select.value);if(!selected.length){bot.disabled=true;return;}
-   const heading=make('h3','',select.value);result.append(heading);const list=make('ul','guide-price-list');   selected.forEach(row=>{const item=make('li','guide-price-card'),label=window.MujiRepairLabel?window.MujiRepairLabel(row[1],lang):row[1];item.append(make('h3','',label));item.append(make('p','repair-total',row[2]===null?t.unknown:'CHF '+row[2].toFixed(0)+'.–'));const a=make('a','on-request',t.request);a.href=(lang==='de'?'/':'/'+lang+'/')+'anfrage.html?model='+encodeURIComponent(row[0])+'&repair='+encodeURIComponent(row[1])+'#reparatur';item.append(a);list.append(item);});result.append(list);
+   const heading=make('h3','',select.value);result.append(heading);const list=make('ul','guide-price-list');   selected.forEach(row=>{const item=make('li','guide-price-card'),label=window.MujiRepairLabel?window.MujiRepairLabel(row[1],lang):row[1];item.append(make('h3','',label));const a=make('a','on-request',t.unknown);a.href=(lang==='de'?'/':'/'+lang+'/')+'anfrage.html?model='+encodeURIComponent(row[0])+'&repair='+encodeURIComponent(row[1])+'#reparatur';item.append(a);list.append(item);});result.append(list);
    const full=document.querySelector('.guide-all-prices');if(full)full.href=(lang==='de'?'/':'/'+lang+'/')+'preise.html?model='+encodeURIComponent(select.value);
    bot.disabled=!window.MujiBotAsk;
   };
