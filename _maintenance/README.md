@@ -1,3 +1,7 @@
+# Repair price rounding — 21 December 2026 (publication approved)
+
+The user explicitly requires rounding DOWN to whole francs, for example CHF 67.91 becomes CHF 67.–. All 1781 published repair prices use floor(i-Restore source price * 0.85) in whole CHF. Keep the 112 unknown prices on request. Apply the same amount and whole-franc display to static catalogues, dynamic selector, guides and MujiBot. Gaming PC prices remain on request.
+
 # Public repair prices — 20 December 2026 (publication approved)
 
 The user explicitly replaces the former request-only policy: existing exact model/repair/quality prices use the currently published https://www.i-restore.ch/reparatur.html amount multiplied by 0.85, rounded DOWN to CHF 0.01. There are 1781 priced positions and 112 unknown positions among the existing 1893 catalogue keys. Unknown, TBA and unmatched quality variants must remain on request; never substitute Premium for an original part. Published amounts are per repair including part and labour. Existing warranties, diagnosis and shipping terms remain unchanged. Gaming PC sale prices stay on request.

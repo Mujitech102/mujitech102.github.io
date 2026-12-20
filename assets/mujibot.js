@@ -202,7 +202,7 @@
           if(options.length>1)needsChoice=true;
           needsQuote=true;
         });
-        const lines=rows.map(r=>{const explanation=window.MujiRepairQuality?.(r[1],lang);return (window.MujiRepairLabel?window.MujiRepairLabel(r[1],lang):r[1])+': '+(r[2]===null?priceCopy.request:'CHF '+r[2].toFixed(2))+(explanation?'\n'+explanation:'');});
+        const lines=rows.map(r=>{const explanation=window.MujiRepairQuality?.(r[1],lang);return (window.MujiRepairLabel?window.MujiRepairLabel(r[1],lang):r[1])+': '+(r[2]===null?priceCopy.request:'CHF '+r[2].toFixed(0)+'.–')+(explanation?'\n'+explanation:'');});
         wanted.filter(c=>!rows.some(r=>c[2].test(r[1]))).forEach(c=>{const labels={de:{lens:'Kameralinse',front:'Frontkamera',back:'Rückseite',screen:'Display',battery:'Akku',charging:'Ladeanschluss',camera:'Kamera',speaker:'Lautsprecher',micro:'Mikrofon',keyboard:'Tastatur'},en:{lens:'Camera lens',front:'Front camera',back:'Back cover',screen:'Screen',battery:'Battery',charging:'Charging port',camera:'Camera',speaker:'Speaker',micro:'Microphone',keyboard:'Keyboard'},fr:{lens:'Lentille',front:'Caméra avant',back:'Dos',screen:'Écran',battery:'Batterie',charging:'Port de charge',camera:'Caméra',speaker:'Haut-parleur',micro:'Microphone',keyboard:'Clavier'},it:{lens:'Lente',front:'Fotocamera frontale',back:'Retro',screen:'Schermo',battery:'Batteria',charging:'Porta di ricarica',camera:'Fotocamera',speaker:'Altoparlante',micro:'Microfono',keyboard:'Tastiera'}};lines.push(labels[lang][c[0]]+': '+priceCopy.request);});
         output.push((quantity>1?quantity+' × ':'')+mention.model+':\n'+[...new Set(lines)].join('\n'));
       });

@@ -111,7 +111,7 @@ if set(lookup)!=set(expected):errors.append('Repair model/part catalogue changed
 for key,price in lookup.items():
  if key not in expected:errors.append('Unknown repair model/part: '+str(key))
  if price != expected.get(key):errors.append('Published repair price differs from verified ledger: '+str(key))
- if price is not None and (price<=0 or abs(price*100-round(price*100))>0.00001):errors.append('Invalid CHF cent rounding: '+str(key))
+ if price is not None and (price<=0 or price!=int(price)):errors.append('Repair price must be a positive whole CHF amount: '+str(key))
 # New gaming PCs carry a 24-month hardware warranty. iPhone offers are checked separately.
 for p in files:
  s=p.read_text()
