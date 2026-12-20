@@ -1,3 +1,9 @@
+# Public repair prices — 20 December 2026 (publication approved)
+
+The user explicitly replaces the former request-only policy: existing exact model/repair/quality prices use the currently published https://www.i-restore.ch/reparatur.html amount multiplied by 0.85, rounded DOWN to CHF 0.01. There are 1781 priced positions and 112 unknown positions among the existing 1893 catalogue keys. Unknown, TBA and unmatched quality variants must remain on request; never substitute Premium for an original part. Published amounts are per repair including part and labour. Existing warranties, diagnosis and shipping terms remain unchanged. Gaming PC sale prices stay on request.
+
+The authoritative current ledger is `_maintenance/published-repair-prices.json`; keep the historical internal recommendations in `approved-repair-prices.json` unchanged. Static catalogue links, dynamic picker, contextual guides and MujiBot must use the same amount. Do not regenerate historical request-only views or publish unverified source variants. No real form submissions for release verification.
+
 # Approved responsive design — 20 December 2026
 
 User selected desktop option 1 and mobile option 2 with the AI screen-repair illustration. Four homepages use the short monochrome layout; supporting service, workshop, review and handover details remain accessible in native disclosures. Shared polish CSS provides the compact header, consistent spacing/buttons and mobile typography across existing content pages. Secondary service directories on service subpages are native disclosures, preserving their links and copy. Hash navigation opens ancestor disclosures.
