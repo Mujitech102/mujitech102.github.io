@@ -280,3 +280,18 @@ body .ui-home :is(a,summary):focus-visible,body .muji-unified-header .muji-quick
 /* Keep the menu label intact on catalogue templates with their own controls. */
 body .muji-unified-header .muji-menu-toggle{flex:0 0 auto!important;width:auto!important;min-width:80px;max-width:none;white-space:nowrap;overflow:visible;box-sizing:border-box;text-indent:0}
 #muji-electric-canvas{display:none!important}
+
+/* Consistent centred content columns, including purchase warranties. */
+body .quality-section > :is(.wrap,.quality-wrap){width:min(1120px,calc(100% - 40px));max-width:1120px;margin-inline:auto;box-sizing:border-box;min-width:0}
+body .quality-section > .quality-wrap{line-height:1.7;overflow-wrap:break-word}
+body .quality-section > .quality-wrap > h2{text-align:center;margin:0 auto 20px;max-width:32ch;font-size:clamp(24px,3vw,34px)}
+body .quality-section > .quality-wrap > p{max-width:76ch;margin:0 auto 16px;color:#555;line-height:1.7}
+body .quality-section > .quality-wrap > p:last-child{margin-bottom:0}
+body .quality-section:not(.service-terms):not(.service-area):not(.manufacturer-service) > .quality-wrap{padding:28px;border:1px solid #ddd;border-radius:16px;background:#fff}
+body .quality-section.service-terms > .quality-wrap{width:100%;max-width:100%}
+@media(max-width:700px){
+ body .quality-section > :is(.wrap,.quality-wrap){width:calc(100% - 36px)}
+ body .quality-section:not(.service-terms):not(.service-area):not(.manufacturer-service) > .quality-wrap{padding:22px 18px}
+ body .quality-section > .quality-wrap > h2{font-size:24px;margin-bottom:16px}
+ body .quality-section.service-terms > .quality-wrap{width:100%}
+}
