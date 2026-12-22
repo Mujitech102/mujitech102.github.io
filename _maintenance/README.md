@@ -1,3 +1,7 @@
+# Single iPhone offer — 22 December 2026 (publication approved)
+
+The user explicitly requested publishing the used blue iPhone 15 Pro 256 GB, one unit at CHF 450, with the latest generated offer image, on the homepage. This is a scoped exception to the prior price-removal instruction: all other numeric device and repair prices remain hidden. Four language homepages, shop and smartphone catalogue link the dedicated product page. New Soft OLED display and battery are aftermarket, with 12-month Mujitech technical warranty, matte blue case and USB-C cable; free Swiss shipping, St. Gallen pickup by appointment. Do not promise original-screen performance or water resistance. Product imagery is illustrative, not evidence of cosmetic condition. No payment or form submission was made. Mark the one-unit offer sold across the pages and structured data when the user confirms sale. Keep existing legal text, services, catalogue records, forms and bot unchanged.
+
 # Device and repair prices — 21 December 2026 (publication approved)
 
 The user withdrew all public numeric device and repair prices. All repair catalogue values must be null and all static rows, selectors, guides and MujiBot must show on-request language without numeric repair totals. Smartphone and gaming PC sale prices also stay on request. Keep internal historic recommendations unchanged. Do not restore the superseded i-Restore price publication or whole-franc rounding. Other service fees, legal text, warranties, product specifications and enquiry logic are unchanged.
