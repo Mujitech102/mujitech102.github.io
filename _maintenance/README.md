@@ -1,3 +1,7 @@
+# Scoped homepage and repair-page SEO — 30 December 2026 (publication approved)
+
+Only the German homepage, iPhone battery guide, laptop/PC repair page and Swiss mail-in page are in scope. Clarify the homepage H1 and add three direct repair-topic links using existing styles. Align the three repair pages' titles, descriptions and introductions with their specific intent; add focused cost/FAQ guidance without new service promises. Correct the obsolete Abtwil kicker on the mail-in page. Preserve the approved design, all language URLs, catalogues, on-request pricing, warranties, terms, images, consent/tracking and enquiry scripts. Private Search Console evidence stays outside this repository.
+
 # Three scoped website fixes — 30 December 2026 (publication approved)
 
 Correct only the home mobile MujiBot launcher selector (`.mujibot-launch`, not `.mujibot-launcher`) so the existing above-dock placement applies. Four homepages refresh this stylesheet version. Replace the broken Pure Base 500DX White BGW38 image with a local model-matched catalogue photograph on four gaming pages; product configuration and text stay unchanged. Source product: https://store.mighty-micro.co.uk/product/15360_8_597781/BGW38--be-quiet-Pure-Base-500DX-White ; image: https://web04.cxcommerce.com/images/images_catalog/Catalog8/79037550_3021851950.jpg . Replace only eight obsolete Abtwil location kickers on repair enquiry and device-handover pages with St. Gallen. Abtwil as service area, appointment terms, prices, forms, tracking and all other content remain unchanged.
