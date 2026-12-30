@@ -270,7 +270,7 @@ body .ui-home :is(a,summary):focus-visible,body .muji-unified-header .muji-quick
  body .ui-home-dock{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:805;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#ffffffed;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #ddd}
  body .ui-home-dock .ui-home-button{flex:1;width:auto;min-width:0;font-size:14px;min-height:48px;padding:10px 12px;line-height:1.4}
  body:has(.ui-home){padding-bottom:calc(78px + env(safe-area-inset-bottom))!important}
- body:has(.ui-home) .mujibot-launcher{bottom:calc(84px + env(safe-area-inset-bottom))!important;left:12px!important;width:44px!important;height:44px!important}
+ body:has(.ui-home) .mujibot-launch{bottom:calc(84px + env(safe-area-inset-bottom))!important;left:12px!important;width:44px!important;height:44px!important}
  body:has(.ui-home) .mujibot-panel{bottom:calc(140px + env(safe-area-inset-bottom))!important;max-height:calc(100dvh - 160px)!important}
  body:has(.ui-home) .ch-privacy-banner{bottom:calc(78px + env(safe-area-inset-bottom));z-index:1000}
 }
