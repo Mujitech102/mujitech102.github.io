@@ -89,3 +89,45 @@
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
 })();
+
+/* Online shop navigation and product search; service and quotation routes stay separate. */
+(() => {
+ const ready=()=>{
+  const lang=(document.documentElement.lang||'de').slice(0,2);
+  const prefix=lang==='de'?'/':'/'+lang+'/';
+  const copy={
+   de:{online:'Online-Shop',products:'Alle Produkte',phones:'Smartphones',account:'Mein Konto',cart:'Warenkorb',quote:'Auf Anfrage',gaming:'Gaming-PCs',software:'Software',overview:'Shopübersicht',search:'Produkte suchen',placeholder:'Zum Beispiel iPhone 15'},
+   en:{online:'Online shop',products:'All products',phones:'Smartphones',account:'My account',cart:'Cart',quote:'On request',gaming:'Gaming PCs',software:'Software',overview:'Shop overview',search:'Search products',placeholder:'For example iPhone 15'},
+   fr:{online:'Boutique en ligne',products:'Tous les produits',phones:'Smartphones',account:'Mon compte',cart:'Panier',quote:'Sur demande',gaming:'PC gaming',software:'Logiciels',overview:'Aperçu de la boutique',search:'Rechercher un produit',placeholder:'Par exemple iPhone 15'},
+   it:{online:'Negozio online',products:'Tutti i prodotti',phones:'Smartphone',account:'Il mio account',cart:'Carrello',quote:'Su richiesta',gaming:'PC gaming',software:'Software',overview:'Panoramica del negozio',search:'Cerca prodotti',placeholder:'Ad esempio iPhone 15'}
+  }[lang]||null;
+  if(!copy)return;
+  const shop='https://shop.mujitech.ch/';
+  const menu=document.querySelector('.muji-site-nav .muji-shop-menu:not(.muji-repair-menu)>div');
+  if(menu){
+   const nodes=[];
+   const label=text=>{const span=document.createElement('span');span.className='muji-shop-group-label';span.textContent=text;nodes.push(span);};
+   const link=(text,url)=>{const a=document.createElement('a');a.href=url;a.textContent=text;nodes.push(a);};
+   label(copy.online);link(copy.products,shop);link(copy.phones,shop+'produkt-kategorie/smartphones/');link(copy.account,shop+'mein-konto/');link(copy.cart,shop+'warenkorb/');
+   label(copy.quote);link(copy.gaming,prefix+'gaming-pcs.html');link(copy.software,prefix+'software.html');link(copy.overview,prefix+'shop.html');menu.replaceChildren(...nodes);
+  }
+  const quick=document.querySelector('.muji-quick-nav');
+  if(!quick)return;
+  const shopLink=quick.querySelector('a[href$="/shop.html"]');
+  if(shopLink){shopLink.href=shop;shopLink.removeAttribute('aria-current');shopLink.classList.add('muji-online-shop-link');}
+  const details=document.createElement('details');details.className='muji-product-search';
+  const summary=document.createElement('summary');summary.setAttribute('aria-label',copy.search);summary.title=copy.search;
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','21');svg.setAttribute('height','21');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.8');svg.setAttribute('aria-hidden','true');
+  const circle=document.createElementNS(svg.namespaceURI,'circle');circle.setAttribute('cx','10.5');circle.setAttribute('cy','10.5');circle.setAttribute('r','6.5');
+  const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d','m16 16 4.5 4.5');svg.append(circle,path);summary.append(svg);
+  const form=document.createElement('form');form.className='muji-product-search-panel';form.role='search';form.method='get';form.action=shop;
+  const label=document.createElement('label');label.htmlFor='muji-product-query';label.textContent=copy.search;
+  const row=document.createElement('div');const input=document.createElement('input');input.id='muji-product-query';input.name='s';input.type='search';input.placeholder=copy.placeholder;input.required=true;
+  const hidden=document.createElement('input');hidden.type='hidden';hidden.name='post_type';hidden.value='product';
+  const button=document.createElement('button');button.type='submit';button.textContent=copy.search;row.append(input,button);form.append(label,row,hidden);details.append(summary,form);quick.append(details);
+  details.addEventListener('toggle',()=>{if(details.open)input.focus();});
+  document.addEventListener('click',e=>{if(details.open&&!details.contains(e.target))details.open=false;});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&details.open){details.open=false;summary.focus();}});
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+})();

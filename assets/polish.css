@@ -295,3 +295,27 @@ body .quality-section.service-terms > .quality-wrap{width:100%;max-width:100%}
  body .quality-section > .quality-wrap > h2{font-size:24px;margin-bottom:16px}
  body .quality-section.service-terms > .quality-wrap{width:100%}
 }
+
+/* Clearly separated online-shop links and an accessible product-search disclosure. */
+body .muji-unified-header .muji-quick-nav .muji-online-shop-link{font-weight:750}
+body .muji-unified-header .muji-shop-group-label{display:block;padding:12px 10px 6px;color:#666;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+body .muji-unified-header .muji-shop-group-label:not(:first-child){border-top:1px solid #ddd;margin-top:6px}
+.muji-unified-header .muji-product-search>summary{display:flex;align-items:center;justify-content:center;list-style:none;min-width:44px;min-height:48px;cursor:pointer;border-radius:10px}
+.muji-product-search>summary::-webkit-details-marker{display:none}
+.muji-product-search>summary:hover,.muji-product-search[open]>summary{background:#f3f3f3}
+.muji-product-search>summary:focus-visible{outline:3px solid #555;outline-offset:3px}
+.muji-product-search:not([open])>.muji-product-search-panel{display:none}
+.muji-unified-header .muji-product-search-panel{position:absolute;z-index:1100;right:0;top:calc(100% + 8px);width:min(480px,calc(100vw - 32px));padding:18px;border:1px solid #ddd;border-radius:14px;background:#fff;box-shadow:0 10px 30px #0001;box-sizing:border-box;margin:0}
+.muji-product-search-panel label{display:block;font-size:14px;font-weight:700;margin-bottom:10px;color:#111}
+.muji-product-search-panel>div{display:flex;gap:8px;min-width:0}
+.muji-product-search-panel input[type=search]{min-width:0;flex:1;width:100%;padding:12px;border:1px solid #ccc;border-radius:9px;background:#fff;color:#111;font:400 16px Arial,Helvetica,sans-serif}
+.muji-product-search-panel button{min-height:46px;padding:10px 13px;border:1px solid #111;border-radius:9px;background:#111;color:#fff;font:600 13px Arial,Helvetica,sans-serif;cursor:pointer}
+.muji-online-shop-card{margin:26px 0;padding:clamp(22px,4vw,38px);border:1px solid #ddd;border-radius:18px;background:#fafafa;max-width:100%;box-sizing:border-box}
+.muji-online-shop-card h2{font-size:clamp(26px,3.5vw,38px);margin:8px 0 14px;color:#111;line-height:1.15}
+.muji-online-shop-card p{max-width:72ch;color:#555;line-height:1.65;margin:12px 0}
+.muji-online-shop-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.muji-online-shop-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;border:1px solid #111;border-radius:10px;background:#111;color:#fff!important;text-decoration:none;font-weight:700}
+.muji-online-shop-actions a+a{background:#fff;color:#111!important;border-color:#ccc}
+.muji-online-shop-card form{position:static;width:100%;max-width:680px;padding:0;border:0;box-shadow:none;background:transparent}
+@media(max-width:700px){body .muji-unified-header .muji-quick-nav{gap:10px}.muji-product-search-panel>div{flex-wrap:wrap}.muji-product-search-panel button{flex-shrink:0}.muji-online-shop-actions a{flex:1 1 auto}}
+@media(max-width:420px){body .muji-unified-header .muji-nav-shell{gap:8px}body .muji-unified-header .muji-quick-nav{gap:5px;font-size:12px}body .muji-unified-header .muji-brand{gap:6px;font-size:21px}body .muji-unified-header .muji-brand img{width:30px;height:30px}body .muji-unified-header .muji-menu-toggle{padding-inline:9px;font-size:12px}.muji-unified-header .muji-product-search>summary{min-width:36px}}

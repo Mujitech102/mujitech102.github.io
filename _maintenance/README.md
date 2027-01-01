@@ -1,3 +1,7 @@
+# Shop navigation and product search — January 2027
+
+Separate the existing live shop at shop.mujitech.ch from repair/service enquiries. Shared navigation adds a product-search disclosure (GET with s and fixed post_type=product) and direct shop/account/cart links; gaming PCs and software remain on-request catalogue routes. The four homepages and shop-overview pages refresh navigation assets. Four shop overviews explain the two purchase routes and link to the live shop; product offers, prices, terms, consent, tracking and enquiry submission code are unchanged. The validator permits only this narrowly defined product-search form, and continues to reject external enquiry forms. No passwords, customer data or provider keys belong in the public repository.
+
 # Scoped homepage and repair-page SEO — 30 December 2026 (publication approved)
 
 Only the German homepage, iPhone battery guide, laptop/PC repair page and Swiss mail-in page are in scope. Clarify the homepage H1 and add three direct repair-topic links using existing styles. Align the three repair pages' titles, descriptions and introductions with their specific intent; add focused cost/FAQ guidance without new service promises. Correct the obsolete Abtwil kicker on the mail-in page. Preserve the approved design, all language URLs, catalogues, on-request pricing, warranties, terms, images, consent/tracking and enquiry scripts. Private Search Console evidence stays outside this repository.

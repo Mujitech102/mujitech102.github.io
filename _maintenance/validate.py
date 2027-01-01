@@ -69,7 +69,14 @@ for p in files:
    if check.returncode:errors.append(f'{rel}: inline JavaScript syntax {check.stderr[:100]}')
  for form in c.forms:
   formcount+=1;a=form['attrs'];fields=[a for t,a in form['fields']]
-  if a.get('action'):errors.append(f'{rel}: external enquiry forms are disabled')
+  # Product search uses only a search term and a fixed product filter, never enquiry data.
+  named={f['name']:f for f in fields if f.get('name')}
+  product_search=(a.get('role')=='search' and a.get('method','').lower()=='get'
+   and a.get('action')=='https://shop.mujitech.ch/' and set(named)=={'s','post_type'}
+   and named['s'].get('type')=='search' and named['post_type'].get('type')=='hidden'
+   and named['post_type'].get('value')=='product'
+   and all(tag in ('input','button') for tag,_ in form['fields']))
+  if a.get('action') and not product_search:errors.append(f'{rel}: external enquiry forms are disabled')
 
 for p,c in pages.items():
  if p in redirects:
