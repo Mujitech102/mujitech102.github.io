@@ -131,3 +131,72 @@
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
 })();
+
+/* Compact presentation: retain content, anchors, enquiry routes and consent. */
+(() => {
+ 'use strict';
+ const ready=()=>{
+  const lang=(document.documentElement.lang||'de').slice(0,2);
+  const words={
+   de:{repair:'Reparaturen',private:'Computerhilfe privat',business:'IT für Firmen',web:'Websites erstellen',shop:'Online-Shop',contact:'Kontakt',request:'Anfrage starten',prices:'Reparaturpreise',buy:'Direkt kaufen',quote:'Nur auf Anfrage',gaming:'Gaming-PCs anfragen',software:'Software anfragen',more:'Weitere Informationen'},
+   en:{repair:'Repairs',private:'Personal computer help',business:'Business IT',web:'Website creation',shop:'Online shop',contact:'Contact',request:'Make an enquiry',prices:'Repair prices',buy:'Buy directly',quote:'On request only',gaming:'Request a gaming PC',software:'Request software',more:'More information'},
+   fr:{repair:'Réparations',private:'Aide informatique privée',business:'IT pour entreprises',web:'Création de sites',shop:'Boutique en ligne',contact:'Contact',request:'Faire une demande',prices:'Prix des réparations',buy:'Acheter directement',quote:'Sur demande uniquement',gaming:'Demander un PC gaming',software:'Demander un logiciel',more:'Informations complémentaires'},
+   it:{repair:'Riparazioni',private:'Assistenza PC privata',business:'IT per aziende',web:'Creazione siti web',shop:'Negozio online',contact:'Contatti',request:'Invia una richiesta',prices:'Prezzi riparazioni',buy:'Acquista direttamente',quote:'Solo su richiesta',gaming:'Richiedi un PC gaming',software:'Richiedi software',more:'Altre informazioni'}
+  };
+  const w=words[lang]||words.de, prefix=lang==='de'?'/':'/'+lang+'/';
+  const nav=document.querySelector('.muji-site-nav');
+  if(nav&&!nav.dataset.compact){
+   const request=nav.querySelector('.muji-nav-action')?.cloneNode(true);
+   const shop=nav.querySelector('.muji-shop-menu:not(.muji-repair-menu)');
+   const link=(label,path)=>{const a=document.createElement('a');a.href=prefix+path;a.textContent=label;if(new URL(a.href,location.href).pathname===location.pathname)a.setAttribute('aria-current','page');return a;};
+   const nodes=[link(w.repair,'reparaturen.html'),link(w.private,'privatkunden.html'),link(w.business,'unternehmen.html'),link(w.web,'websites.html')];
+   if(shop){
+    shop.querySelector('summary').textContent=w.shop;
+    const labels=shop.querySelectorAll('.muji-shop-group-label');
+    if(labels[0])labels[0].textContent=w.buy;
+    if(labels[1])labels[1].textContent=w.quote;
+    for(const a of shop.querySelectorAll('a')){
+     if(a.pathname.endsWith('/gaming-pcs.html'))a.textContent=w.gaming;
+     if(a.pathname.endsWith('/software.html'))a.textContent=w.software;
+    }
+    nodes.push(shop);
+   }
+   nodes.push(link(w.contact,'kontakt.html'));
+   if(request){request.textContent=w.request;nodes.push(request);}
+   nav.replaceChildren(...nodes);nav.dataset.compact='1';
+  }
+  const main=document.querySelector('main');
+  if(!main||/\/assistent\//.test(location.pathname))return;
+  const legal=/\/rechtliches\.html$/.test(location.pathname);
+  let primary=0;
+  const wrap=(section,heading)=>{
+   const details=document.createElement('details');details.className='mj-content-more';
+   const summary=document.createElement('summary');
+   section.before(details);summary.append(heading);details.append(summary,section);
+  };
+  // Only complete secondary sections; never hide forms, selectors or buying controls.
+  for(const section of Array.from(main.querySelectorAll('section'))){
+   if(section.closest('details')||section.parentElement?.closest('section'))continue;
+   if(section.matches('.pagehero,.hero,.w-hero,.ui-home-hero,.ui-home-process,.ui-home-paths,.muji-online-shop-card'))continue;
+   if(section.querySelector('h1,input,select,textarea,form,iframe,[role="dialog"],.refurb-catalog,.gaming-catalog,.price-picker,.repair-picker'))continue;
+   const heading=section.querySelector('h2,h3');if(!heading)continue;
+   if(!legal&&primary++<2)continue;
+   if(legal&&section.querySelector('h2')?.textContent.trim()==='Impressum')continue;
+   if(section.textContent.trim().length<420)continue;
+   wrap(section,heading);
+  }
+  // Anchored service links must reveal their content before scrolling.
+  const reveal=()=>{
+   if(!location.hash)return;
+   let target;try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{return;}
+   if(!target)return;
+   let p=target;let changed=false;
+   while(p){if(p.tagName==='DETAILS'&&!p.open){p.open=true;changed=true;}p=p.parentElement;}
+   if(changed)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+  };
+  reveal();window.addEventListener('hashchange',reveal);
+  window.addEventListener('beforeprint',()=>{document.querySelectorAll('.mj-content-more').forEach(d=>{d.dataset.printOpen=d.open?'1':'0';d.open=true;});});
+  window.addEventListener('afterprint',()=>{document.querySelectorAll('.mj-content-more').forEach(d=>{d.open=d.dataset.printOpen==='1';delete d.dataset.printOpen;});});
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+})();
