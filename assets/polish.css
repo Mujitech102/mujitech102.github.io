@@ -319,3 +319,28 @@ body .muji-unified-header .muji-shop-group-label:not(:first-child){border-top:1p
 .muji-online-shop-card form{position:static;width:100%;max-width:680px;padding:0;border:0;box-shadow:none;background:transparent}
 @media(max-width:700px){body .muji-unified-header .muji-quick-nav{display:flex;gap:10px}body .muji-unified-header .muji-quick-nav>a[href$="/preise.html"]{display:none}.muji-product-search-panel>div{flex-wrap:wrap}.muji-product-search-panel button{flex-shrink:0}.muji-online-shop-actions a{flex:1 1 auto}}
 @media(max-width:420px){body .muji-unified-header .muji-nav-shell{gap:8px}body .muji-unified-header .muji-quick-nav{gap:5px;font-size:12px}body .muji-unified-header .muji-brand{gap:6px;font-size:21px}body .muji-unified-header .muji-brand img{width:30px;height:30px}body .muji-unified-header .muji-menu-toggle{padding-inline:9px;font-size:12px}.muji-unified-header .muji-product-search>summary{min-width:36px}}
+
+/* Clear navigation and secondary content; no transactional controls hidden. */
+.mj-content-more{box-sizing:border-box;max-width:1120px;width:calc(100% - 40px);margin:16px auto;border:1px solid #dedede;border-radius:12px;background:#fff;color:#111}
+.mj-content-more>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 20px;min-height:52px;box-sizing:border-box;cursor:pointer;list-style:none;font-weight:700;line-height:1.4}
+.mj-content-more>summary::-webkit-details-marker{display:none}
+.mj-content-more>summary::after{content:'+';flex:none;font-size:24px;font-weight:400}
+.mj-content-more[open]>summary::after{content:'−'}
+.mj-content-more>summary:focus-visible{outline:3px solid #555;outline-offset:3px}
+.mj-content-more>summary :is(h2,h3){font:inherit!important;color:inherit!important;letter-spacing:normal!important;margin:0!important;padding:0!important}
+.mj-content-more>section{margin:0!important;padding:0 20px 22px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.mj-content-more>section>:is(.wrap,.quality-wrap,.service-search-inner,.workshop-inner){width:100%!important;max-width:none!important;margin:0!important;padding-inline:0!important}
+.mj-content-more p{line-height:1.65;max-width:78ch}
+.mj-content-more[open]>summary{border-bottom:1px solid #eee;margin-bottom:16px}
+body .muji-unified-header .muji-site-nav{font-size:13px}
+body .muji-unified-header .muji-site-nav>a{padding-inline:7px}
+body .muji-unified-header .muji-site-nav a[aria-current=page]{font-weight:800;text-decoration:underline;text-underline-offset:5px}
+body .muji-unified-header .muji-shop-menu>div{max-width:min(400px,calc(100vw - 32px))}
+body footer .footergrid{gap:24px}
+body footer .footergrid p{font-size:14px;line-height:1.55}
+@media(max-width:600px){.mj-content-more{width:calc(100% - 32px);margin:12px auto}.mj-content-more>summary{padding:16px;font-size:15px;gap:12px}.mj-content-more>section{padding:0 16px 18px!important}body .muji-unified-header .muji-site-nav.muji-nav-open{grid-template-columns:1fr}body .muji-unified-header .muji-site-nav>a{border-bottom:1px solid #eee;min-height:48px}body footer .footergrid{gap:20px}}
+@media print{.mj-content-more{break-inside:auto}.mj-content-more>summary::after{display:none}}
+
+/* Shorter introductions without changing the page title or service promise. */
+body .pagehero{padding-block:30px!important}body .pagehero h1,body .w-hero h1{font-size:clamp(30px,4vw,48px)!important;line-height:1.16!important;letter-spacing:-1.4px!important;max-width:900px}body .pagehero .lead{font-size:17px;line-height:1.6;max-width:72ch}body .breadcrumb{padding-block:18px}body .pagehero .device-dropoff{margin-block:20px}body footer{padding-block:28px}
+@media(max-width:600px){body .pagehero{padding-block:22px!important}body .pagehero h1,body .w-hero h1{font-size:30px!important;letter-spacing:-.8px!important}body .pagehero .lead{font-size:16px}}
